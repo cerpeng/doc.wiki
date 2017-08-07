@@ -122,7 +122,7 @@ IM实时通讯[价格介绍](http://www.rongcloud.cn/pricing#free)
 
 ***
 
-# 调研结论
+# 初步调研结论
 
 首选推荐使用融云
 
