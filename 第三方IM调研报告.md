@@ -1,10 +1,10 @@
 # 第三方IM平台调研
 ## 调研对象 
 * RONGCLOUD [融云](http://www.rongcloud.cn/)
-* [融联云通信](http://www.yuntongxun.com/)
+* [容联云通信](http://www.yuntongxun.com/)
 * [网易云通信](http://netease.im/)
 ## 功能性
-### 融联云IM Plus
+### 容联云IM Plus
 
 1. 平台架构
 
@@ -130,7 +130,7 @@ IM实时通讯[价格介绍](http://www.rongcloud.cn/pricing#free)
 
 缺点: IM实时通讯与音视频分为两个产品 集成SDK较为复杂 价格对比容联云略高
 
-其次推荐融联云
+其次推荐容联云
 
 优点:IM实时通讯包含实时音视频 集成SDK相对简单 价格相对低 
 
